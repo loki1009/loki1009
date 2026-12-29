@@ -12,4 +12,4 @@ Computer Science student at **Imam Abdulrahman bin Faisal University (IAU)** in 
 - **Tools:** Git, GitHub, CLI, Jupyter
 
 ### Connect
-- **LinkedIn:** [linkedin.com/in/ahmad-al-jader-17648a422](https://www.linkedin.com/in/ahmad-al-jader-17648a422/) *(update once you set your custom URL)*
+- **LinkedIn:** [linkedin.com/in/ahmad-al-jader-17648a422](https://www.linkedin.com/in/ahmad-al-jader-17648a422/)
